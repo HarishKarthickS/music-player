@@ -11,7 +11,7 @@ npm run dev
 
 Open the printed URL. You should see a dark **Listen** window with a large artwork tile and an empty queue. Use **Add files** for your own audio, or **Play sample** for a two-second generated tuning tone in `public/tuning-tone.wav` (original sine, not a licensed track).
 
-Look: near-black Apple Music–style shell, large artwork, thin transport, rose accent, Nunito Sans.
+The player opens with an empty queue. Add your own audio files to use playback, queue, and lyric controls.
 
 ```bash
 npm run build
